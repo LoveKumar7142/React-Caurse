@@ -1,0 +1,35 @@
+.container{
+    max-width: 100rem;
+    margin: 0 auto;
+}
+.contact-text{
+    color: rgba(41, 40, 39, 0.8);
+    font-weight: 500;
+}
+
+.contact-data{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(225 227 231 / 99%);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.icon{
+    font-size: xx-large;
+}
+.grid-columns{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+@media screen and (max-width : 602px) {
+    .grid-columns{
+    display: grid;
+    grid-template-columns: 1fr;
+    height: 100%;
+}
+}

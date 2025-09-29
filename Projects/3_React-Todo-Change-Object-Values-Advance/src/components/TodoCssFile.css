@@ -1,0 +1,123 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #111010;
+}
+h1{
+    color: #fff;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.input-box{
+    margin: 10px 0;
+    background-color: #fff;
+    color: #111010;
+    font-size: 1.4rem;
+    border: none;
+    padding: 8px 20px;
+    width: 350px;
+    height: 3.2rem;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+.sub-btn{
+    margin: 10px 0;
+    background-color: #ae1818;
+    color: #fff;
+    font-size: 1.5rem;
+    border: none;
+    padding: 0px 20px;
+    height: 3.08rem;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+}
+
+
+.list-item{
+    list-style: none;
+    min-width: 400px;
+    height: 4rem;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px auto;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+span{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    color: #000;
+}
+
+.react-btn>button{
+    background-color: #fff;
+    margin: 0 10px;
+    cursor: pointer;
+    border: none;
+}
+.check-btn,.delete-btn{
+    font-size: 1.5rem;
+    cursor: pointer;
+    width: 3rem;
+    height: 2.3rem;
+    border-radius: 20px;
+    padding: 4px;
+    color: #fff;
+    
+}
+.check-btn{
+    background-color: green;
+}
+.delete-btn{
+    background-color: rgb(207, 92, 92);
+}
+
+.clean-all{
+    background-color: #ae1818;
+    color: #fff;
+    font-size: 1.5rem;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+
+/* 📱 Responsive Design */
+@media (max-width: 480px) {
+    .input-box {
+        width: 250px;
+        font-size: 1rem;
+        height: 2.96rem;
+        padding: 10px 20px;
+    }
+
+    .sub-btn {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .list-item {
+        min-width: 280px;
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .check-btn, .delete-btn {
+        width: 2rem;
+        height: 2rem;
+        font-size: 1rem;
+    }
+}

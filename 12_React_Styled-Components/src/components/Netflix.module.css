@@ -1,0 +1,50 @@
+
+.title{
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.multi-cards{
+    list-style: none;
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px gray;
+
+
+}
+
+.multi-cards>div>img{
+    border-radius: 10px 10px 0 0;
+    width: 100%;
+    
+}
+
+.card-content{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1.25rem;
+}
+
+.super-hit{
+    background-color: rgb(85, 197, 85);
+
+}
+.average{
+    background-color: rgb(216, 216, 11);
+}
+.rating{
+    padding : 2px 10px;
+    border-radius: 5px;
+    margin-left: 5px;
+}

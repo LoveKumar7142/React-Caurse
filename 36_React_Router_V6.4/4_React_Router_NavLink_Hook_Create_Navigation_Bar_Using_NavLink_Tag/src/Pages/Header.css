@@ -1,0 +1,8 @@
+
+.movie{
+    color: aquamarine;
+}
+
+.movie.active{
+    color: #d000ff;
+}

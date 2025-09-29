@@ -1,0 +1,17 @@
+[
+    {
+        "icon" : "MdPlace",
+        "title" : "Find Us",
+        "detail" : "Ghaziabad UP"
+    },
+    {
+        "icon" : "IoCallSharp",
+        "title" : "Call Us",
+        "detail" : "9958029853"
+    },
+    {
+        "icon" : "TbMailPlus",
+        "title" : "Mail Us",
+        "detail" : "lovekumar714283@gmail.com"
+    }
+]

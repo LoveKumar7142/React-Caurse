@@ -1,0 +1,39 @@
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap : 2rem;
+    margin: 2.5rem;
+
+   
+}
+.card-content{
+    box-shadow: 4px 4px 10px rgb(197, 197, 197);
+    border-radius: 10px;
+    width: 30%;
+    list-style: none;
+}
+
+.card-content>div>img{
+    width: 100%;
+    border-radius: 10px 10px 0 0 ;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.rating{
+    padding: 0 5px;
+    border-radius: 5px;
+}
+
+.super-hit{
+    background-color: rgb(10, 181, 10);
+}
+.average{
+    background-color: rgb(229, 229, 43);
+}

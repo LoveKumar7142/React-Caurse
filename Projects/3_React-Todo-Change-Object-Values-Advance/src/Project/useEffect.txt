@@ -1,0 +1,184 @@
+🔥 useEffect Hook in React – Complete Theory
+useEffect React ka ek powerful hook hai jo side effects ko handle karne ke liye use hota hai. Yeh functional components me lifecycle methods (componentDidMount, componentDidUpdate, componentWillUnmount) ka alternative hai.
+
+✨ What is useEffect?
+React me jab bhi koi component render hota hai, tab kabhi-kabhi hume kuch extra kaam karna padta hai, jaise:
+✅ API call karna (Data fetch karna)
+✅ DOM manipulation (Title update, animations, etc.)
+✅ Event listeners add/remove karna
+✅ Local storage ya database me data store/update karna
+✅ Timers (setTimeout, setInterval) manage karna
+
+⚡ useEffect ye sab kaam handle karta hai component render hone ke baad.
+
+🎯 Syntax of useEffect
+jsx
+Copy
+Edit
+import { useEffect } from "react";
+
+useEffect(() => {
+  // Yeh code tab chalega jab component render hoga
+  console.log("Effect is running...");
+
+  return () => {
+    console.log("Cleanup function running...");
+  };
+}, [dependencies]); // Dependency array
+🛠 Types of useEffect Based on Dependency Array
+1️⃣ useEffect with Empty Dependency Array ([])
+➡ Yeh sirf ek baar chalega, jab component mount hoga.
+
+🔹 Use case: API call, event listener setup, timers, etc.
+
+jsx
+Copy
+Edit
+import { useEffect } from "react";
+
+useEffect(() => {
+  console.log("Component mounted");
+
+  return () => {
+    console.log("Component unmounted");
+  };
+}, []); // Empty array → Runs only once
+📌 Return function cleanup ke liye hota hai, jo component unmount hone par chalega.
+
+2️⃣ useEffect with Dependencies ([state])
+➡ Jab bhi dependency (state ya prop) update hoti hai, useEffect dubara chalega.
+
+🔹 Use case: Jab kisi state ya prop ke change hone par koi effect lagana ho.
+
+jsx
+Copy
+Edit
+import { useState, useEffect } from "react";
+
+function Counter() {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    console.log(`Count changed: ${count}`);
+  }, [count]); // Runs only when count changes
+
+  return (
+    <div>
+      <p>Count: {count}</p>
+      <button onClick={() => setCount(count + 1)}>Increment</button>
+    </div>
+  );
+}
+🔹 Agar multiple dependencies deni ho, to unko array me likh sakte hain:
+
+jsx
+Copy
+Edit
+useEffect(() => {
+  console.log(`Count: ${count}, Name: ${name}`);
+}, [count, name]); // Runs when count OR name changes
+3️⃣ useEffect without Dependency Array (NO [])
+➡ Yeh har render ke baad chalega.
+
+🔹 Use case: Agar har render ke baad koi kaam karna ho.
+⚠ But, iska zyada use avoid karna chahiye kyunki ye performance slow kar sakta hai.
+
+jsx
+Copy
+Edit
+useEffect(() => {
+  console.log("Component re-rendered");
+});
+🚀 Real-World Examples
+✅ Fetching API Data using useEffect
+jsx
+Copy
+Edit
+import { useState, useEffect } from "react";
+
+function Posts() {
+  const [posts, setPosts] = useState([]);
+
+  useEffect(() => {
+    fetch("https://jsonplaceholder.typicode.com/posts")
+      .then((res) => res.json())
+      .then((data) => setPosts(data));
+
+    return () => console.log("Cleanup function (if needed)");
+  }, []); // Empty array → Runs only on mount
+
+  return (
+    <div>
+      <h1>Posts</h1>
+      {posts.map((post) => (
+        <p key={post.id}>{post.title}</p>
+      ))}
+    </div>
+  );
+}
+✅ Changing the Document Title Dynamically
+jsx
+Copy
+Edit
+import { useState, useEffect } from "react";
+
+function TitleChanger() {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    document.title = `Count: ${count}`;
+  }, [count]); // Updates title whenever count changes
+
+  return (
+    <div>
+      <p>Count: {count}</p>
+      <button onClick={() => setCount(count + 1)}>Increase Count</button>
+    </div>
+  );
+}
+✅ Handling Event Listeners Properly
+jsx
+Copy
+Edit
+import { useEffect } from "react";
+
+function EventListenerExample() {
+  useEffect(() => {
+    const handleResize = () => {
+      console.log("Window resized");
+    };
+
+    window.addEventListener("resize", handleResize);
+
+    return () => {
+      window.removeEventListener("resize", handleResize);
+      console.log("Event listener removed (cleanup)");
+    };
+  }, []); // Runs only once
+
+  return <h1>Resize the window and check console</h1>;
+}
+🔹 Yaha cleanup function (return () => {}) event listener ko remove karta hai jab component unmount hota hai. Isse memory leaks prevent hote hain.
+
+🎯 Summary Table
+useEffect Type	Kab Chalega?
+useEffect(() => {...}, [])	Sirf ek baar (Mount hone pe)
+useEffect(() => {...}, [count])	Jab count update ho
+useEffect(() => {...})	Har render ke baad
+🔥 Common Mistakes to Avoid
+❌ useEffect ko bina dependencies ke use karna (infinite loop cause ho sakta hai)
+✔ useEffect(() => { ... }, [state]) ka use karo.
+
+❌ Cleanup function nahi likhna jab zaroori ho (e.g., event listeners, timers)
+✔ return () => {...} cleanup function ka use karo.
+
+❌ Too many state updates inside useEffect
+✔ Agar multiple state updates chahiye, unko ek function me wrap karo.
+
+ Final Thoughts
+1️ useEffect sirf render hone ke baad chalta hai.
+2️ Dependency array define karna zaroori hai warna unwanted re-renders ho sakte hain.
+3️ useEffect ka cleanup function zaroori hai jab event listeners ya timers use karein.
+4️ Performance optimize karne ke liye dependency array ka sahi use karo.
+
+Agar aur koi doubt ho ya kisi specific topic pe detail chahiye to batao! 

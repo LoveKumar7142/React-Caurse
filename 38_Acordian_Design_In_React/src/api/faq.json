@@ -1,0 +1,127 @@
+[
+    {
+        "qno": 1,
+        "question": "What is React?",
+        "answer": "React is a JavaScript library for building user interfaces, maintained by Facebook."
+    },
+    {
+        "qno": 2,
+        "question": "What are components in React?",
+        "answer": "Components are independent and reusable pieces of UI in a React application."
+    },
+    {
+        "qno": 3,
+        "question": "What is JSX?",
+        "answer": "JSX is a syntax extension that allows writing HTML-like code inside JavaScript."
+    },
+    {
+        "qno": 4,
+        "question": "What are props in React?",
+        "answer": "Props are used to pass data from one component to another, typically from parent to child."
+    },
+    {
+        "qno": 5,
+        "question": "What is state in React?",
+        "answer": "State is a local data storage that is mutable and controls the behavior of a component."
+    },
+    {
+        "qno": 6,
+        "question": "What is the difference between props and state?",
+        "answer": "Props are read-only and passed from parent, whereas state is internal and can be changed."
+    },
+    {
+        "qno": 7,
+        "question": "What is useState hook?",
+        "answer": "useState is a React hook that allows using state in functional components."
+    },
+    {
+        "qno": 8,
+        "question": "What is useEffect hook?",
+        "answer": "useEffect allows you to perform side effects such as data fetching or DOM manipulation in function components."
+    },
+    {
+        "qno": 9,
+        "question": "What is useRef used for?",
+        "answer": "useRef returns a mutable ref object whose .current property is initialized to the passed argument."
+    },
+    {
+        "qno": 10,
+        "question": "What is useContext in React?",
+        "answer": "useContext allows you to access context directly in function components."
+    },
+    {
+        "qno": 11,
+        "question": "What is useReducer in React?",
+        "answer": "useReducer is used to manage more complex state logic in React components."
+    },
+    {
+        "qno": 12,
+        "question": "What is custom hook in React?",
+        "answer": "A custom hook is a function that starts with 'use' and allows you to extract component logic into reusable functions."
+    },
+    {
+        "qno": 13,
+        "question": "What is React Router?",
+        "answer": "React Router is a standard library for routing in React applications."
+    },
+    {
+        "qno": 14,
+        "question": "How to navigate between pages using React Router?",
+        "answer": "Using the <Link> or useNavigate() from 'react-router-dom' to change routes."
+    },
+    {
+        "qno": 15,
+        "question": "What is a Switch component in React Router v5?",
+        "answer": "Switch renders the first child <Route> that matches the location."
+    },
+    {
+        "qno": 16,
+        "question": "What replaced Switch in React Router v6?",
+        "answer": "<Routes> is used instead of <Switch> in React Router v6."
+    },
+    {
+        "qno": 17,
+        "question": "How do you handle 404 pages in React Router?",
+        "answer": "Using a Route with path='*' to catch undefined routes."
+    },
+    {
+        "qno": 18,
+        "question": "What is lazy loading in React?",
+        "answer": "Lazy loading allows components to load only when needed using React.lazy and Suspense."
+    },
+    {
+        "qno": 19,
+        "question": "What is Suspense in React?",
+        "answer": "Suspense lets you wait for some code to load and declaratively specify a loading UI."
+    },
+    {
+        "qno": 20,
+        "question": "How to fetch data in React?",
+        "answer": "You can fetch data using fetch API, Axios, or other data-fetching libraries inside useEffect."
+    },
+    {
+        "qno": 21,
+        "question": "What is Axios in React?",
+        "answer": "Axios is a promise-based HTTP client used to make requests to the server."
+    },
+    {
+        "qno": 22,
+        "question": "How to use icons in React?",
+        "answer": "Icons can be used from libraries like react-icons, Material UI, FontAwesome, etc."
+    },
+    {
+        "qno": 23,
+        "question": "What is react-icons?",
+        "answer": "react-icons is a library that provides popular icon packs as React components."
+    },
+    {
+        "qno": 24,
+        "question": "How do you create a form in React?",
+        "answer": "You can use controlled components where form data is handled by the state."
+    },
+    {
+        "qno": 25,
+        "question": "What is controlled vs uncontrolled component?",
+        "answer": "Controlled component is controlled by React state, while uncontrolled uses DOM directly via refs."
+    }
+]

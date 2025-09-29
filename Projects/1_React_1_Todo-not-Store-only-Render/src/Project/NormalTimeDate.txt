@@ -1,0 +1,27 @@
+// Agar tumhara goal date aur time ko ek readable format me convert karna hai, to toLocaleDateString() aur toLocaleTimeString() sahi tarike se kaam karenge. Par agar tumhe ek specific format chahiye, jaise "YYYY-MM-DD HH:MM:SS", to Intl.DateTimeFormat ya toISOString() ka use kar sakte ho.
+
+
+
+const now = new Date();
+
+const dateFormat = now.toLocaleDateString('en-GB'); // Output: "18/02/2025" (DD/MM/YYYY)
+const timeFormat = now.toLocaleTimeString('en-GB'); // Output: "10:45:30 AM"
+
+console.log(dateFormat);
+console.log(timeFormat);
+
+
+
+// Agar custom format chahiye to padStart() ke sath bhi bana sakte ho:
+
+
+const year = now.getFullYear();
+const month = String(now.getMonth() + 1).padStart(2, '0'); // 0-based index
+const day = String(now.getDate()).padStart(2, '0');
+
+const hours = String(now.getHours()).padStart(2, '0');
+const minutes = String(now.getMinutes()).padStart(2, '0');
+const seconds = String(now.getSeconds()).padStart(2, '0');
+
+const customFormat = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+console.log(customFormat); // Output: "2025-02-18 10:45:30"
